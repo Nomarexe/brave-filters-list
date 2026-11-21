@@ -1,6 +1,6 @@
 ## Liste regionali ottimizzate
 
-- [0-ALL-Region]([INSERISCI_LINK_RAW_DELLA_LISTA_GLOBALE](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/0-ALL-Region.txt))
+- [0-ALL-Region](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/0-ALL-Region.txt)
 - [Albania](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/albania.txt)
 - [Bulgarian](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/bulgarian.txt)
 - [Chinese](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/chinese.txt)
