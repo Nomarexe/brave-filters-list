@@ -1,54 +1,6 @@
-## RealADBlock
+## Liste regionali ottimizzate
 
-### Pubblicità e protezione
-
-- [uBlock Ads](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/ublock-ads.txt)
-- [EasyList](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/easylist.txt)
-- [AdGuard Ads](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/adguard-ads.txt)
-- [AdGuard Mobile Ads](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/adguard-mobile-ads.txt)
-- [Peter Lowe’s Ad and Tracking Servers](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/peter-lowes-ad-and-tracking-servers.txt)
-- [Dan Pollock’s Hosts](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/dan-pollocks-hosts.txt)
-
-### Malware, phishing e sicurezza
-
-- [uBlock Badware](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/ublock-badware.txt)
-- [Online Malicious URL Blocklist](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/online-malicious-url-blocklist.txt)
-- [Phishing URL Blocklist](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/phishing-url-blocklist.txt)
-- [Block Outsider Intrusion into LAN](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/block-outsider-intrusion-into-lan.txt)
-
-### Privacy e tracciamento
-
-- [uBlock Privacy](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/ublock-privacy.txt)
-- [EasyPrivacy](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/easyprivacy.txt)
-- [Legitimate URL Shortener](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/legitimate-url-shortener.txt)
-- [URL Tracking Protection](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/url-tracking-protection.txt)
-
-### Correzioni, cookie e contenuti indesiderati
-
-- [uBlock Quick Fixes](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/ublock-quick-fixes.txt)
-- [uBlock Unbreak](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/ublock-unbreak.txt)
-- [uBlock Annoyances](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/ublock-annoyances.txt)
-- [uBlock Cookie Notices](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/ublock-cookie-notices.txt)
-- [EasyList Cookie Notices](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/easylist-cookie-notices.txt)
-- [AdGuard Cookie Notices](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/adguard-cookie-notices.txt)
-
-### Social, widget e altre notifiche
-
-- [EasyList Social Widgets](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/easylist-social-widgets.txt)
-- [AdGuard Social Widgets](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/adguard-social-widgets.txt)
-- [Fanboy Anti-Facebook](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/fanboy-anti-facebook.txt)
-- [EasyList Other Annoyances](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/easylist-other-annoyances.txt)
-- [EasyList AI Widgets](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/easylist-ai-widgets.txt)
-- [EasyList Chat Widgets](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/easylist-chat-widgets.txt)
-- [EasyList Newsletter Notices](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/easylist-newsletter-notices.txt)
-- [EasyList Notifications](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/easylist-notifications.txt)
-- [AdGuard Mobile App Banners](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/adguard-mobile-app-banners.txt)
-- [AdGuard Other Annoyances](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/adguard-other-annoyances.txt)
-- [AdGuard Popup Overlays](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/adguard-popup-overlays.txt)
-- [AdGuard Widgets](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/adguard-widgets.txt)
-
-## Liste regionali
-
+- [0-ALL-Region]([INSERISCI_LINK_RAW_DELLA_LISTA_GLOBALE](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/0-ALL-Region.txt))
 - [Albania](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/albania.txt)
 - [Bulgarian](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/bulgarian.txt)
 - [Chinese](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/chinese.txt)
@@ -86,29 +38,14 @@
 - [Ukrainian](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/ukrainian.txt)
 - [Vietnamese](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/vietnamese.txt)
 
+## Liste Personalizzate
+- [RealADBlock](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/0-RealADBlock.txt)- [Plus](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Plus/0-PLUS.txt)
 ## SiteBlock
-
-- [NoPorno](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoPorno.txt)
-- [NoGames](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoGames.txt)
-- [NoFakeNews](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoFakeNews.txt)
-
+- [NoPorno](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoPorno.txt)- [NoGames](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoGames.txt)- [NoFakeNews](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoFakeNews.txt)
 ## Focus
+- [CleanFacebook](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanFacebook.txt)- [CleanYoutube](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanYoutube.txt)- [CleanGithub](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanGithub.txt)- [CleanDuck](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanDuck.txt)- [CleanProton](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanProton.txt)- [CleanBlibliatodo](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanBibliatodo.txt)
 
-- [CleanFacebook](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanFacebook.txt)
-- [CleanYoutube](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanYoutube.txt)
-- [CleanGithub](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanGithub.txt)
-- [CleanDuck](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanDuck.txt)
-- [CleanProton](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanProton.txt)
-- [CleanBlibliatodo](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanBibliatodo.txt)
-
-## Plus
-
-- [AdGuard Tracking Protection](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Plus/adguard-tracking-protection.txt)
-- [Hagezi Native Amazon](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Plus/hagezi-native-amazon.txt)
-- [Hagezi Native Apple](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Plus/hagezi-native-apple.txt)
-- [Hagezi Native Microsoft](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Plus/hagezi-native-microsoft.txt)
-- [PrivacyBadGer](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Plus/PrivacyBadGer-Block.txt)
-# Installazione e aggiornamento liste UB
+# Installazione e aggiornamento liste UB Originali
 
 ```bash
 #!/usr/bin/env bash
@@ -118,7 +55,7 @@ while IFS='|' read -r nome url; do    file="$DEST/$nome"    tmp="$(mktemp "$DEST
 echo "File scaricati/aggiornati in: $DEST"exit "$errori"
 ```
 
-# Installazione e aggiornamento liste regionali
+# Installazione e aggiornamento liste regionali originali
 
 ```bash
 #!/usr/bin/env bash
@@ -139,7 +76,7 @@ while IFS='|' read -r nome url; do    file="$DEST/$nome"    tmp="$(mktemp "$DEST
 echo "File salvati/aggiornati in: $DEST"exit "$errori"
 ```
 
-# Installazione e aggiornamento liste Plus
+# Installazione e aggiornamento liste Plus originali
 
 ```bash
 #!/usr/bin/env bash
