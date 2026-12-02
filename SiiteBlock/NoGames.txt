@@ -428,7 +428,6 @@
 ||aperturescience.com^
 ||apexwebgaming.com^
 ||api.razzlepuzzles.com^
-||api.twitch.tv^
 ||api.yontoo.com^
 ||api2.playhaven.com^
 ||apocalypsis.org^
