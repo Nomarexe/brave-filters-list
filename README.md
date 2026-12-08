@@ -269,5 +269,9 @@ echo "Download completato in: $ROOT"
 exit "$errori"
 
 ```
+# Installazione e aggiornamento di bpc-paywall-filter.txt originale
 
-
+```bash
+curl -L 'https://gitflic.ru/project/magnolia1234/bypass-paywalls-clean-filters/blob/raw?file=bpc-paywall-filter.txt' \
+  -o bpc-paywall-filter.txt
+```
