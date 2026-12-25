@@ -26,3 +26,4 @@ www.youtube.com##ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-o
 www.youtube.com##ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(5)
 www.youtube.com##ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(6)
 www.youtube.com##ytd-notification-topbar-button-renderer.ytd-masthead.style-scope
+m.youtube.com##ytm-watch-metadata-app-promo-renderer
