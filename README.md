@@ -39,11 +39,23 @@
 - [Vietnamese](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Region/vietnamese.txt)
 
 ## Liste Personalizzate
-- [RealADBlock](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/0-RealADBlock.txt)- [Plus](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Plus/0-PLUS.txt)
+- [RealADBlock](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/RealADBlock/0-RealADBlock.txt)
+- [Plus](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Plus/0-PLUS.txt)
+
 ## SiteBlock
-- [NoPorno](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoPorno.txt)- [NoGames](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoGames.txt)- [NoFakeNews](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoFakeNews.txt)
+- [NoPorno](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoPorno.txt)
+- [NoGames](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoGames.txt)
+- [NoFakeNews](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoFakeNews.txt)
+- [NoGoogle](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoGoogle.txt)
+- [NoMeta](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoMeta.txt)
+
 ## Focus
-- [CleanFacebook](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanFacebook.txt)- [CleanYoutube](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanYoutube.txt)- [CleanGithub](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanGithub.txt)- [CleanDuck](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanDuck.txt)- [CleanProton](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanProton.txt)- [CleanBlibliatodo](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanBibliatodo.txt)
+- [CleanFacebook](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanFacebook.txt)
+- [CleanYoutube](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanYoutube.txt)
+- [CleanGithub](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanGithub.txt)
+- [CleanDuck](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanDuck.txt)
+- [CleanProton](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanProton.txt)
+- [CleanBibliatodo](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanBibliatodo.txt)
 
 # Installazione e aggiornamento liste UB Originali
 
