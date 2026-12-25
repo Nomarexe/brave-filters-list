@@ -6181,3 +6181,10 @@
 ||media.tenor.com^
 ||media1.tenor.co^
 ||media1.tenor.com^
+
+! Eccezioni minime per guardare video pubblici su YouTube senza sbloccare gli altri servizi Google.
+@@||youtube.com^
+@@||youtubei.googleapis.com^
+@@||googlevideo.com^
+@@||ytimg.com^
+@@||ytimg.googleusercontent.com^
