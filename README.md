@@ -47,7 +47,10 @@
 - [NoGames](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoGames.txt)
 - [NoFakeNews](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoFakeNews.txt)
 - [NoGoogle](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoGoogle.txt)
+- [NoGoogleYesYoutube](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoGoogleYesYoutube.txt) — blocca Google ma lascia raggiungibili YouTube, l'API del player, i flussi video e le risorse statiche.
 - [NoMeta](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/SiiteBlock/NoMeta.txt)
+
+Per provare `NoGoogleYesYoutube`, aggiungi il suo URL come lista personalizzata nel blocco contenuti; usala al posto di `NoGoogle`. I video pubblici restano visibili senza un account Google.
 
 ## Focus
 - [CleanFacebook](https://raw.githubusercontent.com/Nomarexe/brave-filters-list/refs/heads/main/Focus/CleanFacebook.txt)
