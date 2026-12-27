@@ -17507,7 +17507,6 @@ alternatives-economiques.fr##div#paywall-fallback-message
 ||amazingly.m.facebook.com^
 @@/cdn-cgi/pe/bag2?*static.getclicky.com%2Fjs$domain=amazingpics.net
 ||amazom.workplace.com^
-||amazon.com/*/cerberus/log/
 ||amazon.com/1/action-impressions/
 ||amazon.com/ax/claim/log|
 ||amazon.com/empty.gif?
@@ -17515,7 +17514,6 @@ alternatives-economiques.fr##div#paywall-fallback-message
 ||amazon.com/shoppingaids/logimpression?
 ||amazon.com^*/impress.html
 ||amazon.de/gp/uedata*adblk
-@@||amazoncustomerservice.d2.sc.omtrdc.net^$domain=amazon.es
 ||amazon.facebook.com^
 ||amazona.1.accountkit.com^
 ||amazonaws.com/?wsid=
@@ -20338,7 +20336,7 @@ anime-drama.jp###block-11
 ||apasxolisi-intern.facebook.pl^
 ||apay-us.amazon.com/cs/uedata
 ||apbs.m.workplace.com^
-||apbs.workplace.com^
+
 ||apcdp.apnews.com^
 ||apchem.freebasics.com^
 ||apcinfo.motorolasolutions.com^
@@ -28074,7 +28072,7 @@ athabascau.ca##+js(set-constant, WURFL, {})
 ||aturel-pilat.frwww.facebook.co^
 ||atv-ps.amazon.com/swift/page/xrayVOD?deviceID=
 ||atv.conlonmotorsportsfortsask.ca^
-||atvtg.andieswim.com^
+
 ||atwdb.workplace.com^
 ||atwww.facebook.at^
 ||atwww.facebook.co^
@@ -96513,7 +96511,7 @@ ilsole24ore.com##div.s24_adb
 ||imagepipeline-base.src.main.com.facebook.ca^
 ||images-amazon.com^*/ClientSideMetricsAUIJavascript*.js
 ||images-ppe.adsyndication.msn.com^
-||images-www.alpha-04-2.accountkit.com^
+
 ||images.0.discoverapp.com^
 ||images.0.freebasics.com^
 ||images.a.flukebiomedical.com^
@@ -122131,9 +122129,9 @@ m.lenta.ru##.b-footer_counters
 ||m.me^
 ||m.media-amazon.com/images/G/*/msa/vowels/metrics
 ||m.media-amazon.com/images/I/*/BotCXMetricsCollectionJSAsset
-||m.media-amazon.com/images/S/sash/*.js?csm_attribution=
+
 ||m.mediazilla.com^
-||m.mentavi.com^
+
 ||m.meta.ae^
 ||m.metaenterprise.com^
 ||m.mirror.facebook.net^
@@ -127711,7 +127709,7 @@ mdpr.jp##.p-articleList__heading:has(+ div#taboola-below-article-thumbnails-desk
 ||media-allrecipes.com/assets/deployables/*/analytics.bundled.js
 ||media-amazon.com/images/*/metrics.jpg
 ||media-ams.cdn.whatsapp.net^
-||media-ams2-1.cdn.whatsapp.net^
+
 ||media-ams4-1.cdn.whatsapp.net^
 ||media-analytic.com/gtag.js
 ||media-arn2-1.cdn.whatsapp.net^
@@ -155098,8 +155096,8 @@ _tracking.php?b=
 ||amazon.*/ReportEvent
 ||amazon.com*/record-impressions?
 ||amazon.com*/recordevent.html?
-||ana*.inews24.com^
-||analytics-*-nfl.yinzcam.com^
+
+
 ||analytics-api.dvdfab.
 ||analytics-rollout-*.amazonaws.com^
 ||analytics-v*.eip.telegraph.co.uk^
@@ -529088,9 +529086,9 @@ tweakers.net##+js(set-constant, WebTrekkClickMap, noopFunc)
 ||unagi.amazon.cn^
 ||unagi.amazon.co.jp^
 ||unagi.amazon.co.uk^
-||unagi.amazon.com^
+
 ||unagi.amazon.com.au^
-||unagi.amazon.com.be^
+
 ||unagi.amazon.com.br^
 ||unagi.amazon.com.mx^
 ||unagi.amazon.com.tr^
